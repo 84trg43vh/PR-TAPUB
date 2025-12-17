@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRÓTAPUB | Marketing 360°</title>
+    <meta name="description" content="PRÓTAPUB: Ecossistema completo de marketing digital premium. Tudo em um só lugar com design exclusivo e resultados extraordinários.">
+    
+    <!-- Fontes Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="imagens/favicon.ico">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-preloader">
+                <img src="imagens/prota.png" alt="PRÓTAPUB">
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Premium -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo Principal -->
+                <a href="#hero" class="logo">
+                    <img src="imagens/prota.png" alt="PRÓTAPUB" class="logo-img">
+                </a>
+                
+                <!-- Menu Desktop -->
+                <div class="nav-menu">
+                    <div class="nav-left">
+                        <a href="#servicos" class="nav-link">
+                            <span class="nav-number">01</span>
+                            <span class="nav-text">Serviços</span>
+                        </a>
+                        <a href="#ecossistema" class="nav-link">
+                            <span class="nav-number">02</span>
+                            <span class="nav-text">Ecossistema</span>
+                        </a>
+                        <a href="#diferenciais" class="nav-link">
+                            <span class="nav-number">03</span>
+                            <span class="nav-text">Diferenciais</span>
+                        </a>
+                    </div>
+                    
+                    <div class="nav-right">
+                        <a href="#contato" class="cta-btn">
+                            <span>Iniciar Projeto</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Menu Mobile -->
+                <button class="menu-toggle" id="menuToggle">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+            </nav>
+        </div>
+        
+        <!-- Menu Mobile -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <img src="imagens/prota.png" alt="PRÓTAPUB" class="mobile-logo">
+            </div>
+            <div class="mobile-nav">
+                <a href="#servicos" class="mobile-nav-item">
+                    <span>Serviços Integrados</span>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#ecossistema" class="mobile-nav-item">
+                    <span>Ecossistema</span>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#diferenciais" class="mobile-nav-item">
+                    <span>Diferenciais</span>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#planos" class="mobile-nav-item">
+                    <span>Planos</span>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#contato" class="mobile-nav-item">
+                    <span>Contato</span>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+            </div>
+            <div class="mobile-social">
+                <a href="https://instagram.com/seu-perfil" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/5511999999999" target="_blank" class="social-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://tiktok.com/@seu-perfil" target="_blank" class="social-icon">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section com Vídeo -->
+    <section class="hero" id="hero">
+        <!-- Background com Efeito de Partículas -->
+        <div class="hero-particles" id="particles"></div>
+        
+        <!-- Vídeo Hero -->
+        <div class="video-hero">
+            <!-- SEU VÍDEO AQUI -->
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="videos/seu-video.mp4" type="video/mp4">
+                <source src="videos/seu-video.webm" type="video/webm">
+                Seu navegador não suporta vídeo HTML5.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <!-- Logo Flutuante -->
+                <div class="logo-floating">
+                    <img src="imagens/prota.png" alt="PRÓTAPUB">
+                </div>
+                
+                <!-- Badge -->
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Marketing 360° Premium</span>
+                </div>
+                
+                <!-- Título Principal -->
+                <h1 class="hero-title">
+                    <span class="title-line">ECOSSISTEMA COMPLETO DE</span>
+                    <span class="title-line highlight">MARKETING DIGITAL</span>
+                </h1>
+                
+                <!-- Subtítulo -->
+                <p class="hero-subtitle">
+                    Tudo que sua marca precisa em um único lugar. Do planejamento à execução, 
+                    entregamos resultados extraordinários com tecnologia, criatividade e estratégia.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="hero-actions">
+                    <a href="#contato" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        <span>Começar Projeto</span>
+                    </a>
+                    <a href="#video" class="btn-secondary">
+                        <div class="play-icon">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span>Ver Demonstração</span>
+                    </a>
+                </div>
+                
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="6">0</div>
+                        <div class="stat-label">Serviços Integrados</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="360">0</div>
+                        <div class="stat-label">Graus de Cobertura</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">% Dedicados</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <a href="#servicos" class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll</span>
+        </a>
+    </section>
+
+    <!-- Logos Flutuantes -->
+    <div class="logos-container">
+        <div class="logo-item">
+            <img src="imagens/prota.png" alt="PRÓTAPUB">
+        </div>
+        <div class="logo-item">
+            <img src="imagens/prota.png" alt="PRÓTAPUB">
+        </div>
+        <div class="logo-item">
+            <img src="imagens/prota.png" alt="PRÓTAPUB">
+        </div>
+    </div>
+
+    <!-- Serviços Premium -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <!-- Header -->
+            <div class="section-header">
+                <div class="section-logo">
+                    <img src="imagens/prota.png" alt="PRÓTAPUB">
+                </div>
+                <div class="section-title-container">
+                    <div class="section-label">
+                        <span class="label-number">01</span>
+                        <span class="label-text">SERVIÇOS</span>
+                    </div>
+                    <h2 class="section-title">Integração <span class="highlight">Total</span></h2>
+                    <p class="section-subtitle">
+                        Domínio completo de todas as áreas do marketing digital, trabalhando em perfeita harmonia
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Grid de Serviços -->
+            <div class="servicos-grid">
+                <!-- Filmmaker -->
+                <div class="servico-card">
+                    <div class="servico-header">
+                        <div class="servico-icon">
+                            <i class="fas fa-film"></i>
+                            <div class="servico-logo">
+                                <img src="imagens/prota.png" alt="PRÓTAPUB">
+                            </div>
+                        </div>
+                        <div class="servico-number">01</div>
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Filmmaker</h3>
+                        <p class="servico-descricao">
+                            Produção cinematográfica completa: vídeos corporativos, campanhas publicitárias, 
+                            conteúdo para redes sociais e storytelling premium.
+                        </p>
+                        <div class="servico-image">
+                            <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Produção de Vídeo">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design -->
+                <div class="servico-card">
+                    <div class="servico-header">
+                        <div class="servico-icon">
+                            <i class="fas fa-paint-brush"></i>
+                            <div class="servico-logo">
+                                <img src="imagens/prota.png" alt="PRÓTAPUB">
+                            </div>
+                        </div>
+                        <div class="servico-number">02</div>
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Design</h3>
+                        <p class="servico-descricao">
+                            Identidade visual premium, UI/UX design, materiais gráficos e design system 
+                            completo para sua marca se destacar.
+                        </p>
+                        <div class="servico-image">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Design Gráfico">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Fotografia -->
+                <div class="servico-card">
+                    <div class="servico-header">
+                        <div class="servico-icon">
+                            <i class="fas fa-camera"></i>
+                            <div class="servico-logo">
+                                <img src="imagens/prota.png" alt="PRÓTAPUB">
+                            </div>
+                        </div>
+                        <div class="servico-number">03</div>
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Fotografia</h3>
+                        <p class="servico-descricao">
+                            Sessões fotográficas profissionais: produtos, lifestyle, eventos corporativos 
+                            e conteúdo institucional de alta qualidade.
+                        </p>
+                        <div class="servico-image">
+                            <img src="imagens/KAUA.PNG" alt="Fotografia">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tráfego Pago -->
+                <div class="servico-card">
+                    <div class="servico-header">
+                        <div class="servico-icon">
+                            <i class="fas fa-chart-line"></i>
+                            <div class="servico-logo">
+                                <img src="imagens/prota.png" alt="PRÓTAPUB">
+                            </div>
+                        </div>
+                        <div class="servico-number">04</div>
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Tráfego Pago</h3>
+                        <p class="servico-descricao">
+                            Gestão estratégica de anúncios em Google Ads, Meta Ads, LinkedIn e TikTok 
+                            para maximizar ROI e gerar leads qualificados.
+                        </p>
+                        <div class="servico-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Marketing Digital">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Social Media -->
+                <div class="servico-card">
+                    <div class="servico-header">
+                        <div class="servico-icon">
+                            <i class="fas fa-hashtag"></i>
+                            <div class="servico-logo">
+                                <img src="imagens/prota.png" alt="PRÓTAPUB">
+                            </div>
+                        </div>
+                        <div class="servico-number">05</div>
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Social Media</h3>
+                        <p class="servico-descricao">
+                            Gestão completa de redes sociais, criação de conteúdo estratégico, 
+                            community management e análise de performance avançada.
+                        </p>
+                        <div class="servico-image">
+                            <img src="https://images.unsplash.com/photo-1611605698335-8b1569810432?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Social Media">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desenvolvimento -->
+                <div class="servico-card">
+                    <div class="servico-header">
+                        <div class="servico-icon">
+                            <i class="fas fa-code"></i>
+                            <div class="servico-logo">
+                                <img src="imagens/prota.png" alt="PRÓTAPUB">
+                            </div>
+                        </div>
+                        <div class="servico-number">06</div>
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Desenvolvimento</h3>
+                        <p class="servico-descricao">
+                            Sites institucionais premium, e-commerces, aplicativos web e mobile, 
+                            sistemas personalizados e soluções tecnológicas sob medida.
+                        </p>
+                        <div class="servico-image">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Desenvolvimento">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA Serviços -->
+            <div class="servicos-cta">
+                <div class="cta-content">
+                    <div class="cta-logo">
+                        <img src="imagens/prota.png" alt="PRÓTAPUB">
+                    </div>
+                    <h3 class="cta-title">Todas as soluções em um único ecossistema</h3>
+                    <p class="cta-text">
+                        Elimine a fragmentação e tenha todos os serviços de marketing trabalhando em sincronia 
+                        para entregar resultados extraordinários.
+                    </p>
+                    <a href="#contato" class="cta-btn">
+                        <span>Consultoria Gratuita</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vídeo Explicativo -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <div class="video-header">
+                <div class="section-label">
+                    <span class="label-number">02</span>
+                    <span class="label-text">ECOSSISTEMA</span>
+                </div>
+                <h2 class="video-title">Como Funciona o <span class="highlight">Sistema Integrado</span></h2>
+            </div>
+            
+            <div class="video-container">
+                <!-- Player de Vídeo -->
+                <div class="video-player">
+                    <div class="player-wrapper">
+                        <!-- SEU VÍDEO EXPLICATIVO AQUI -->
+                        <video id="demoVideo" class="demo-video" poster="imagens/video-poster.jpg">
+                            <source src="videos/video-explicativo.mp4" type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                        
+                        <div class="player-controls">
+                            <button class="play-btn" id="playBtn">
+                                <div class="play-icon-large">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </button>
+                            <div class="video-info">
+                                <div class="video-title-small">Ecossistema PRÓTAPUB</div>
+                                <div class="video-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress"></div>
+                                    </div>
+                                    <div class="video-time">2:45</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Logo no Player -->
+                    <div class="video-logo">
+                        <img src="imagens/prota.png" alt="PRÓTAPUB">
+                    </div>
+                </div>
+                
+                <!-- Benefícios -->
+                <div class="video-beneficios">
+                    <div class="beneficio-item">
+                        <div class="beneficio-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <div class="beneficio-content">
+                            <h4>Sincronia Total</h4>
+                            <p>Todos os serviços trabalham em harmonia, eliminando gaps na comunicação.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="beneficio-item">
+                        <div class="beneficio-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="beneficio-content">
+                            <h4>Resultados Mensuráveis</h4>
+                            <p>Métricas claras e relatórios transparentes de performance em todos os canais.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="beneficio-item">
+                        <div class="beneficio-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="beneficio-content">
+                            <h4>Escalabilidade</h4>
+                            <p>Soluções que crescem com seu negócio, adaptando-se às suas necessidades.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="diferenciais" id="diferenciais">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-number">03</span>
+                    <span class="label-text">DIFERENCIAIS</span>
+                </div>
+                <h2 class="section-title">Por que escolher a <span class="highlight">PRÓTAPUB</span></h2>
+            </div>
+            
+            <div class="diferenciais-grid">
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3 class="diferencial-title">Integração Completa</h3>
+                    <p class="diferencial-desc">
+                        Todos os serviços conversam entre si, criando um fluxo contínuo e eficiente.
+                    </p>
+                </div>
+                
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="diferencial-title">Equipe Multidisciplinar</h3>
+                    <p class="diferencial-desc">
+                        Especialistas em cada área trabalhando de forma coordenada e estratégica.
+                    </p>
+                </div>
+                
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="diferencial-title">Foco em Resultados</h3>
+                    <p class="diferencial-desc">
+                        Estratégias pensadas para entregar ROI mensurável e crescimento sustentável.
+                    </p>
+                </div>
+                
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="diferencial-title">Processos Otimizados</h3>
+                    <p class="diferencial-desc">
+                        Metodologias ágeis e ferramentas avançadas para máxima eficiência.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos -->
+    <section class="planos" id="planos">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-number">04</span>
+                    <span class="label-text">INVESTIMENTO</span>
+                </div>
+                <h2 class="section-title">Planos <span class="highlight">Estratégicos</span></h2>
+                <p class="section-subtitle">
+                    Soluções personalizadas para cada necessidade
+                </p>
+                
+                <div class="preco-destaque">
+                    <div class="preco-label">A partir de</div>
+                    <div class="preco-valor">
+                        <span class="moeda">R$</span>
+                        <span class="valor">4.000</span>
+                        <span class="periodo">/mês</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="planos-grid">
+                <!-- Plano 1 -->
+                <div class="plano-card">
+                    <div class="plano-header">
+                        <div class="plano-logo">
+                            <img src="imagens/prota-mini.png" alt="PRÓTAPUB">
+                        </div>
+                        <h3 class="plano-nome">Essencial</h3>
+                        <div class="plano-preco">
+                            <span class="preco">R$ 4.000</span>
+                            <span class="periodo">/mês</span>
+                        </div>
+                    </div>
+                    <div class="plano-conteudo">
+                        <ul class="plano-lista">
+                            <li><i class="fas fa-check"></i> Até 2 serviços integrados</li>
+                            <li><i class="fas fa-check"></i> Suporte por e-mail</li>
+                            <li><i class="fas fa-check"></i> Relatórios mensais</li>
+                            <li><i class="fas fa-check"></i> Reuniões quinzenais</li>
+                        </ul>
+                        <a href="#contato" class="plano-btn">Solicitar Proposta</a>
+                    </div>
+                </div>
+                
+                <!-- Plano 2 (Destaque) -->
+                <div class="plano-card destaque">
+                    <div class="plano-badge">Mais Popular</div>
+                    <div class="plano-header">
+                        <div class="plano-logo">
+                            <img src="imagens/prota-mini.png" alt="PRÓTAPUB">
+                        </div>
+                        <h3 class="plano-nome">Profissional</h3>
+                        <div class="plano-preco">
+                            <span class="preco">R$ 7.000</span>
+                            <span class="periodo">/mês</span>
+                        </div>
+                    </div>
+                    <div class="plano-conteudo">
+                        <ul class="plano-lista">
+                            <li><i class="fas fa-check"></i> Até 4 serviços integrados</li>
+                            <li><i class="fas fa-check"></i> Suporte prioritário</li>
+                            <li><i class="fas fa-check"></i> Relatórios semanais</li>
+                            <li><i class="fas fa-check"></i> Reuniões semanais</li>
+                            <li><i class="fas fa-check"></i> Estratégia personalizada</li>
+                        </ul>
+                        <a href="#contato" class="plano-btn destaque-btn">Escolher Plano</a>
+                    </div>
+                </div>
+                
+                <!-- Plano 3 -->
+                <div class="plano-card">
+                    <div class="plano-header">
+                        <div class="plano-logo">
+                            <img src="imagens/prota-mini.png" alt="PRÓTAPUB">
+                        </div>
+                        <h3 class="plano-nome">Enterprise</h3>
+                        <div class="plano-preco">
+                            <span class="preco">R$ 12.000</span>
+                            <span class="periodo">/mês</span>
+                        </div>
+                    </div>
+                    <div class="plano-conteudo">
+                        <ul class="plano-lista">
+                            <li><i class="fas fa-check"></i> Todos os serviços integrados</li>
+                            <li><i class="fas fa-check"></i> Gerente dedicado</li>
+                            <li><i class="fas fa-check"></i> Relatórios personalizados</li>
+                            <li><i class="fas fa-check"></i> Reuniões sob demanda</li>
+                            <li><i class="fas fa-check"></i> Consultoria estratégica</li>
+                        </ul>
+                        <a href="#contato" class="plano-btn">Agendar Consultoria</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="plano-nota">
+                <i class="fas fa-info-circle"></i>
+                <p>Cada projeto é avaliado individualmente. Valores podem variar conforme escopo e complexidade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <div class="contato-logo">
+                        <img src="imagens/prota.png" alt="PRÓTAPUB">
+                    </div>
+                    <h2 class="contato-title">Vamos criar algo <span class="highlight">extraordinário</span>?</h2>
+                    <p class="contato-desc">
+                        Entre em contato para uma consultoria gratuita e descubra como o ecossistema PRÓTAPUB 
+                        pode transformar sua presença digital.
+                    </p>
+                    
+                    <div class="contato-detalhes">
+                        <div class="detalhe-item">
+                            <div class="detalhe-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="detalhe-content">
+                                <h4>E-mail</h4>
+                                <p>protapub@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detalhe-item">
+                            <div class="detalhe-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="detalhe-content">
+                                <h4>Telefone</h4>
+                                <p>(11) 9999-9999</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contato-social">
+                        <p>Siga nossas redes:</p>
+                        <div class="social-links">
+                            <a href="https://instagram.com/seu-perfil" target="_blank" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/5511999999999" target="_blank" class="social-link">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="https://tiktok.com/@seu-perfil" target="_blank" class="social-link">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contato-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nome" placeholder="Seu nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Seu melhor e-mail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="telefone" placeholder="Telefone (com DDD)">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="servico" required>
+                                <option value="" disabled selected>Serviço de interesse</option>
+                                <option value="filmmaker">Filmmaker</option>
+                                <option value="design">Design</option>
+                                <option value="fotografia">Fotografia</option>
+                                <option value="trafego">Tráfego Pago</option>
+                                <option value="social">Social Media</option>
+                                <option value="desenvolvimento">Desenvolvimento</option>
+                                <option value="completo">Ecossistema Completo</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="mensagem" rows="4" placeholder="Conte sobre seu projeto..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Enviar Mensagem</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="imagens/prota.png" alt="PRÓTAPUB" class="footer-logo">
+                    <p class="footer-tagline">
+                        Ecossistema premium de marketing digital
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Serviços</h4>
+                    <a href="#servicos">Filmmaker</a>
+                    <a href="#servicos">Design</a>
+                    <a href="#servicos">Fotografia</a>
+                    <a href="#servicos">Tráfego Pago</a>
+                    <a href="#servicos">Social Media</a>
+                    <a href="#servicos">Desenvolvimento</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Empresa</h4>
+                    <a href="#ecossistema">Ecossistema</a>
+                    <a href="#diferenciais">Diferenciais</a>
+                    <a href="#planos">Planos</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                
+                <div class="footer-cta">
+                    <h4 class="footer-title">Inicie agora</h4>
+                    <a href="#contato" class="footer-btn">
+                        <span>Começar Projeto</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; <span id="currentYear"></span> PRÓTAPUB. Todos os direitos reservados.
+                </p>
+                
+                <div class="footer-social">
+                    <a href="https://instagram.com/seu-perfil" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/5511999999999" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://tiktok.com/@seu-perfil" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
